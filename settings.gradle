@@ -1,0 +1,5 @@
+rootProject.name = 'KratosMinigames'
+include 'common'
+include 'DeathSwap'
+include 'BlockShuffle'
+include 'Tag'

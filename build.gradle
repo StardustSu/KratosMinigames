@@ -1,0 +1,24 @@
+plugins {
+    id 'java'
+    id "com.github.johnrengelman.shadow" version "8.1.1"
+}
+
+group = 'ru.kratosmc'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+
+}
+
+tasks.register("copy") {
+//    exec {
+//        commandLine("bash", "-c", "rm /root/KratosMinigames/build/*.jar")
+//    }
+    exec {
+        commandLine("bash", "-c", "cp /root/KratosMinigames/*/build/libs/* /root/KratosMinigames/build/")
+    }
+}

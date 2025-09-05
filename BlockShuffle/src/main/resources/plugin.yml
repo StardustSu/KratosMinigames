@@ -1,0 +1,6 @@
+name: BlockShuffle
+version: '1.0-SNAPSHOT'
+main: ru.kratosmc.mini.BlockShufflePlugin
+api-version: '1.21'
+authors: [Nico]
+description: <3

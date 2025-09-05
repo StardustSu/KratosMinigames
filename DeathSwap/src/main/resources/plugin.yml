@@ -1,0 +1,9 @@
+name: DeathSwap
+version: '1.0-SNAPSHOT'
+main: ru.kratosmc.mini.DeathSwapPlugin
+api-version: '1.21'
+authors: [Nico]
+description: <3
+commands:
+  hardmode:
+    permission: kratos.admin

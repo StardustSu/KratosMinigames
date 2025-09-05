@@ -1,0 +1,6 @@
+name: Tag
+version: "1.0-SNAPSHOT"
+main: ru.kratosmc.mini.TagPlugin
+api-version: "1.21"
+authors: [Nico]
+description: <3
